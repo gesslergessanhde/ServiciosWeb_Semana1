@@ -1,7 +1,7 @@
-package com.servweb.prueba2026.service;
+package com.webservice.prueba.service;
 
-import com.servweb.prueba2026.model.Estudiante;
-import com.servweb.prueba2026.repository.EstudianteRepository;
+import com.webservice.prueba.model.Estudiante;
+import com.webservice.prueba.repository.EstudianteRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

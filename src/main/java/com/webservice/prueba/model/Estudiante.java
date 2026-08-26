@@ -1,4 +1,4 @@
-package com.servweb.prueba2026.model;
+package com.webservice.prueba.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

@@ -1,7 +1,7 @@
-package com.servweb.prueba2026.controller;
+package com.webservice.prueba.controller;
 
-import com.servweb.prueba2026.model.Estudiante;
-import com.servweb.prueba2026.service.EstudianteService;
+import com.webservice.prueba.model.Estudiante;
+import com.webservice.prueba.service.EstudianteService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

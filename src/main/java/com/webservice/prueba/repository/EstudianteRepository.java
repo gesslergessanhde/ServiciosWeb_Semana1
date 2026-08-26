@@ -1,6 +1,6 @@
-package com.servweb.prueba2026.repository;
+package com.webservice.prueba.repository;
 
-import com.servweb.prueba2026.model.Estudiante;
+import com.webservice.prueba.model.Estudiante;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface EstudianteRepository extends JpaRepository<Estudiante, Long> {
